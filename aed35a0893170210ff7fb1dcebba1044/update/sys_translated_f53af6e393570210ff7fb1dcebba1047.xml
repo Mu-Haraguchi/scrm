@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_translated">
+    <sys_translated action="INSERT_OR_UPDATE">
+        <element>name</element>
+        <id/>
+        <label>業務カレンダー(原口作成)：新しいタブ</label>
+        <language>ja</language>
+        <name>pa_tabs</name>
+        <sys_class_name>sys_translated</sys_class_name>
+        <sys_created_by>haraguchi.munehisa</sys_created_by>
+        <sys_created_on>2024-07-16 04:24:04</sys_created_on>
+        <sys_id>f53af6e393570210ff7fb1dcebba1047</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>業務カレンダー(原口作成)：新しいタブ</sys_name>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>sys_translated_f53af6e393570210ff7fb1dcebba1047</sys_update_name>
+        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+        <sys_updated_on>2024-07-16 04:24:04</sys_updated_on>
+        <value>f93af6e393570210ff7fb1dcebba1041業務カレンダー(原口作成)：新しいタブ</value>
+    </sys_translated>
+</record_update>

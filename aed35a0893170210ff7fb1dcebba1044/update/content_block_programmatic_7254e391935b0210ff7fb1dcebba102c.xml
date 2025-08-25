@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="content_block_programmatic">
+    <content_block_programmatic action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category>general</category>
+        <condition/>
+        <conditional>false</conditional>
+        <frame/>
+        <logged_on>false</logged_on>
+        <name>test</name>
+        <programmatic_content><![CDATA[<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">
+<style>
+.example{
+    background-image: linear-gradient(to right top, transparent calc(50% - 0.5px), #999 50%, #999 calc(50% + 0.5px), transparent calc(50% + 1px));
+}
+.txt__center{
+    text-align: center;
+}
+.txt_right{
+    text-align: right;
+}
+.txt_left{
+    text-align: left;
+}
+
+</style>
+gs.getMessage("aaaa");
+<h1 class="txt__center"></h1>
+<p class="txt__center"><span style="font-size: 24pt;"><strong><u>工事費確認書</u></strong></span></p>
+<p class="txt_right"><span style="font-size: 10pt;">　　　　　　YYYY-MM-DD HH24:MM　　　　　　　ZZ9/ZZ9　　　　　　</span></p>
+<p class="txt_left"><strong><span style="font-size: 10pt;">　　&lt;</span><span style="text-decoration: underline;"><span style="font-size: 10pt;">支店名&gt;　　　　　　　　　　　　　</span></span></strong></p>
+<p class="txt_left"><strong><span style="font-size: 10pt;">　　&lt;</span></strong><span style="text-decoration: underline;"><strong><span style="font-size: 10pt;">契約年度&gt;　　　　　　　　　　　　</span></strong></span></p>
+<p class="txt_left"><strong><span style="font-size: 10pt;">　　&lt;</span></strong><span style="text-decoration: underline;"><strong><span style="font-size: 10pt;">ＪＶ名&gt;　　　　　　　　　　　　　</span></strong></span></p>
+<p class="txt_left"><strong><span style="font-size: 10pt;">　　&lt;</span></strong><span style="text-decoration: underline;"><strong><span style="font-size: 10pt;">月締年月&gt;　　　　　　　　　　　　</span></strong></span></p>
+<p class="txt_right"><span style="font-size: 14pt;"><strong><span style="text-decoration: underline;">合計金額　　　　　　　　　　</span></strong></span></p>
+<p></p>
+<table class="c-matrix" style="height: 323px; width: 99.7075%;" border="3">
+<tbody>
+<tr style="height: 85.2344px;">
+<th class="example" style="height: 85.2344px; width: 31.6287%;">
+<p style="position: relative; right: 110px; top: 40px;"><span style="font-size: 14pt;">エリア名</span></p>
+<p style="position: relative; left: 140px; bottom: 40px;"><span style="font-size: 14pt;">区分</span><span style="font-size: 14pt;"></span></p>
+</th>
+<th style="width: 17.3253%; height: 85.2344px;"><span style="font-size: 14pt;">所外</span></th>
+<th style="width: 17.3253%; height: 85.2344px;"><span style="font-size: 14pt;">所内</span></th>
+<th style="width: 17.3253%; height: 85.2344px;"><span style="font-size: 14pt;">宅内</span></th>
+<th style="width: 16.5195%; height: 85.2344px;"><span style="font-size: 14pt;">小計</span></th>
+</tr>
+<tr style="height: 40.6771px;">
+<th style="width: 31.6287%; height: 40.6771px;"><span style="font-size: 18.6667px;">XXXXX</span></th>
+<td style="width: 17.3253%; height: 40.6771px;"><span style="font-size: 14pt;">表コンテンツ1-1</span></td>
+<td style="width: 17.3253%; height: 40.6771px;"><span style="font-size: 14pt;">表コンテンツ2-1</span></td>
+<td style="width: 17.3253%; height: 40.6771px;"><span style="font-size: 14pt;">表コンテンツ3-1</span></td>
+<td style="width: 16.5195%; height: 40.6771px;"><span style="font-size: 14pt;">表コンテンツ4-1</span></td>
+</tr>
+<tr style="height: 40.6771px;">
+<th style="width: 31.6287%; height: 40.6771px;"><span style="font-size: 18.6667px;">YYYYY</span></th>
+<td style="width: 17.3253%; height: 40.6771px;"><span style="font-size: 14pt;">表コンテンツ1-1</span></td>
+<td style="width: 17.3253%; height: 40.6771px;"><span style="font-size: 14pt;">表コンテンツ2-1</span></td>
+<td style="width: 17.3253%; height: 40.6771px;"><span style="font-size: 14pt;">表コンテンツ3-1</span></td>
+<td style="width: 16.5195%; height: 40.6771px;"><span style="font-size: 14pt;">表コンテンツ4-1</span></td>
+</tr>
+<tr style="height: 51.4193px;">
+<th style="width: 31.6287%; height: 51.4193px;"><span style="font-size: 18.6667px;">ZZZZZ</span></th>
+<td style="width: 17.3253%; height: 51.4193px;"><span style="font-size: 14pt;">表コンテンツ1-1</span></td>
+<td style="width: 17.3253%; height: 51.4193px;"><span style="font-size: 14pt;">表コンテンツ2-1</span></td>
+<td style="width: 17.3253%; height: 51.4193px;"><span style="font-size: 14pt;">表コンテンツ3-1</span></td>
+<td style="width: 16.5195%; height: 51.4193px;"><span style="font-size: 14pt;">表コンテンツ4-1</span></td>
+</tr>
+<tr style="height: 41.4193px;">
+<th style="width: 31.6287%; height: 41.4193px;"><span style="font-size: 14pt;">小計<span id="mce_129"></span></span></th>
+<td style="width: 17.3253%; height: 41.4193px;"><span style="font-size: 14pt;">表コンテンツ1-1</span></td>
+<td style="width: 17.3253%; height: 41.4193px;"><span style="font-size: 14pt;">表コンテンツ2-1</span></td>
+<td style="width: 17.3253%; height: 41.4193px;"><span style="font-size: 14pt;">表コンテンツ3-1</span></td>
+<td style="width: 16.5195%; height: 41.4193px;"><span style="font-size: 14pt;">表コンテンツ4-1</span></td>
+</tr>
+</tbody>
+</table>
+</j:jelly>
+
+]]></programmatic_content>
+        <sys_class_name>content_block_programmatic</sys_class_name>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-09 07:43:38</sys_created_on>
+        <sys_id>7254e391935b0210ff7fb1dcebba102c</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>test</sys_name>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>content_block_programmatic_7254e391935b0210ff7fb1dcebba102c</sys_update_name>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-10 09:21:25</sys_updated_on>
+        <two_phase>false</two_phase>
+    </content_block_programmatic>
+</record_update>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1c41ae9193d30210ff7fb1dcebba1071" label="チェックシート" max_length="40" name="x_622814_scrm_check_seat" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Calendar" max_length="32" name="u_calendar" reference="x_622814_scrm_calendar" type="reference"/>
+        <element label="Count ticket" max_length="40" name="u_count_ticket" type="string"/>
+        <element label="PW Manual" max_length="40" name="u_pw_manual" type="boolean"/>
+        <element label="SD Deliver" max_length="40" name="u_sd_deliver" type="boolean"/>
+        <element label="SD and Ticket" max_length="40" name="u_sd_ticket" type="boolean"/>
+        <element label="Second check unfinished" max_length="40" name="u_second_check_unfinished" type="string"/>
+        <element label="Secrecy or NDA" max_length="40" name="u_secrecy_or_nda" type="boolean"/>
+        <element label="Split condition" max_length="40" name="u_split_condition" type="boolean"/>
+        <element label="Status Update Complete" max_length="40" name="u_status_update_complete" type="boolean"/>
+        <element label="Template Item" max_length="40" name="u_template_item" type="boolean"/>
+        <element label="Update Status" max_length="40" name="u_update_status" type="boolean"/>
+        <index name="index">
+            <element name="u_calendar"/>
+        </index>
+    </element>
+</database>

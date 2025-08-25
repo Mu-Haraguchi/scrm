@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_translated">
+    <sys_translated action="INSERT_OR_UPDATE">
+        <element>name</element>
+        <id/>
+        <label>期限リスト</label>
+        <language>ja</language>
+        <name>sys_ui_action</name>
+        <sys_class_name>sys_translated</sys_class_name>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-08 02:24:57</sys_created_on>
+        <sys_id>b6329d0193d30210ff7fb1dcebba101c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>期限リスト</sys_name>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>sys_translated_b6329d0193d30210ff7fb1dcebba101c</sys_update_name>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-08 02:24:57</sys_updated_on>
+        <value>Deadline list</value>
+    </sys_translated>
+</record_update>

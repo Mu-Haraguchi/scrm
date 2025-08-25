@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="37bccaa1936b4210ff7fb1dcebba10ba" label=" SD report date" max_length="40" name="x_622814_scrm_sd_report_date" type="collection">
+        <element label=" SD report" max_length="40" name="u_sd_report" type="string"/>
+        <element label=" SD report date" max_length="40" name="u_sd_report_date" type="glide_date"/>
+    </element>
+</database>

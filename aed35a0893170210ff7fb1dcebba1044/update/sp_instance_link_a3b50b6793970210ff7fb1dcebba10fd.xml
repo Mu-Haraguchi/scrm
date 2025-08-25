@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance_link">
+    <sp_instance_link action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <class_name/>
+        <color>default</color>
+        <css/>
+        <glyph/>
+        <id/>
+        <kb_article/>
+        <kb_category/>
+        <kb_topic/>
+        <order>1</order>
+        <roles/>
+        <sc_cat_item/>
+        <sc_category/>
+        <short_description/>
+        <size>md</size>
+        <sp_column display_value="1">b8b5c76793970210ff7fb1dcebba107d</sp_column>
+        <sp_page/>
+        <sp_widget display_value="Icon Link">3caa67afcb13020000f8d856634c9c2e</sp_widget>
+        <sys_class_name>sp_instance_link</sys_class_name>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-16 05:14:25</sys_created_on>
+        <sys_id>a3b50b6793970210ff7fb1dcebba10fd</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>ああああ</sys_name>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>sp_instance_link_a3b50b6793970210ff7fb1dcebba10fd</sys_update_name>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-16 05:15:46</sys_updated_on>
+        <title>ああああ</title>
+        <type>url</type>
+        <url>x_622814_scrm_calendar.list</url>
+        <widget_parameters><![CDATA[{
+	"link_template": {
+		"value": "",
+		"displayValue": ""
+	}
+}]]></widget_parameters>
+    </sp_instance_link>
+    <sys_translated_text action="delete_multiple" query="documentkey=a3b50b6793970210ff7fb1dcebba10fd"/>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>a3b50b6793970210ff7fb1dcebba10fd</documentkey>
+        <fieldname>short_description</fieldname>
+        <language>ja</language>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-16 05:14:25</sys_created_on>
+        <sys_id>e7b50b6793970210ff7fb1dcebba10fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-16 05:14:25</sys_updated_on>
+        <tablename>sp_instance_link</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>a3b50b6793970210ff7fb1dcebba10fd</documentkey>
+        <fieldname>title</fieldname>
+        <language>ja</language>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-16 05:14:25</sys_created_on>
+        <sys_id>afb54b6793970210ff7fb1dcebba1000</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-16 05:15:08</sys_updated_on>
+        <tablename>sp_instance_link</tablename>
+        <value>ああああ</value>
+    </sys_translated_text>
+</record_update>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_grid_canvas_pane">
+    <sys_grid_canvas_pane action="INSERT_OR_UPDATE">
+        <grid_canvas display_value="業務カレンダー(原口作成)：新しいタブ">f13af6e393570210ff7fb1dcebba103f</grid_canvas>
+        <height>14</height>
+        <portal_widget display_value="Created 2024-07-16 04:24:36">ed5a36e393570210ff7fb1dcebba10de</portal_widget>
+        <posx>0</posx>
+        <posy>14</posy>
+        <sys_class_name>sys_grid_canvas_pane</sys_class_name>
+        <sys_created_by>haraguchi.munehisa</sys_created_by>
+        <sys_created_on>2024-07-16 04:24:36</sys_created_on>
+        <sys_id>295a36e393570210ff7fb1dcebba10e1</sys_id>
+        <sys_mod_count>36</sys_mod_count>
+        <sys_name>f13af6e393570210ff7fb1dcebba103f</sys_name>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>sys_grid_canvas_pane_295a36e393570210ff7fb1dcebba10e1</sys_update_name>
+        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+        <sys_updated_on>2024-07-22 00:57:04</sys_updated_on>
+        <width>4</width>
+    </sys_grid_canvas_pane>
+</record_update>

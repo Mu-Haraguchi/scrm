@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_customer_report" label="Customer report" language="en" table="x_622814_scrm_case_master">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_customer_report</element>
+            <help/>
+            <hint/>
+            <label>Customer report</label>
+            <language>en</language>
+            <name>x_622814_scrm_case_master</name>
+            <plural>Customer reports</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-05 07:32:32</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Customer report</sys_name>
+            <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+            <sys_update_name>sys_documentation_x_622814_scrm_case_master_u_customer_report_en</sys_update_name>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-05 07:32:32</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

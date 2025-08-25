@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <condition/>
+        <description>Default access control on x_622814_scrm_celebrations_holidays</description>
+        <local_or_existing>Local</local_or_existing>
+        <name>x_622814_scrm_celebrations_holidays</name>
+        <operation display_value="write">write</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-22 04:57:57</sys_created_on>
+        <sys_id>7c8bfd2993e74210ff7fb1dcebba1045</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_622814_scrm_celebrations_holidays</sys_name>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>sys_security_acl_7c8bfd2993e74210ff7fb1dcebba1045</sys_update_name>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-22 04:57:57</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

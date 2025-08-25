@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="292522c893970210ff7fb1dcebba10b7" label="案件マスタ" max_length="40" name="x_622814_scrm_case_master" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Business negotiation name" max_length="40" name="u_business_negotiation_name" type="string"/>
+        <element label="Case ID" max_length="40" name="u_case_id" type="string"/>
+        <element label="Contract renewal month" max_length="40" name="u_contract_renewal_month" type="glide_date"/>
+        <element label="Customer report" max_length="40" name="u_customer_report" type="string"/>
+        <element label="End date" max_length="40" name="u_end_date" type="glide_date"/>
+        <element label="For differentiation" max_length="40" name="u_for_differentiation" type="string"/>
+        <element label="Kuri-musu item" max_length="40" name="u_kuri_musu_item" type="string"/>
+        <element choice="3" default="1" label="レベル" max_length="40" name="u_level" type="string">
+            <choice>
+                <element inactive_on_update="false" label="レベル1" language="ja" sequence="1" value="1"/>
+                <element inactive_on_update="false" label="レベル2" language="ja" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="レベル3" language="ja" sequence="3" value="3"/>
+                <element inactive_on_update="false" label="レベル4" language="ja" sequence="4" value="4"/>
+                <element inactive_on_update="false" label="レベル5" language="ja" sequence="5" value="5"/>
+                <element inactive_on_update="false" label="Apple" language="ja" sequence="6" value="apple"/>
+            </choice>
+        </element>
+        <element label="Number of files" max_length="40" name="u_number_of_files" type="string"/>
+        <element label="Number of seats" max_length="40" name="u_number_of_seats" type="string"/>
+        <element label="Procedure number" max_length="40" name="u_procedure_number" type="string"/>
+        <element label="Project classification" max_length="40" name="u_project_classification" type="string"/>
+        <element label="SD report" max_length="40" name="u_sd_report" type="string"/>
+        <element label="Start date" max_length="40" name="u_start_date" type="glide_date"/>
+        <element label="Storage location" max_length="40" name="u_storage_location" type="string"/>
+        <element label="Symbol" max_length="40" name="u_symbol" type="string"/>
+        <element label="作業内容" max_length="256" name="u_work_details" type="string"/>
+    </element>
+</database>

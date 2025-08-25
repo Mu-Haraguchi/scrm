@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="10de4665936b4210ff7fb1dcebba1015" label="Customer report date" max_length="40" name="x_622814_scrm_customer_report_date" type="collection">
+        <element label="Customer report" max_length="40" name="u_customer_report" type="string"/>
+        <element label="Customer report date" max_length="40" name="u_customer_report_date" type="glide_date"/>
+    </element>
+</database>

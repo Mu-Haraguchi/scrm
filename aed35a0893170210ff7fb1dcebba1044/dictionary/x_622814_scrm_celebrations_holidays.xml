@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="cbf8f56593e74210ff7fb1dcebba10d8" label="Celebrations Holidays" max_length="40" name="x_622814_scrm_celebrations_holidays" type="collection">
+        <element label="Content" max_length="40" name="u_content" type="string"/>
+        <element label="Date" max_length="40" name="u_date" type="glide_date"/>
+    </element>
+</database>

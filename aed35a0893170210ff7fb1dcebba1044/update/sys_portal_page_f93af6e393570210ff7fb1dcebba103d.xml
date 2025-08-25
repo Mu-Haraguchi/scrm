@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update node_type="sys_portal_page" unload_date="2025-08-25 06:55:30">
+    <sys_portal_page action="INSERT_OR_UPDATE">
+        <layout/>
+        <order/>
+        <read_roles>snc_internal</read_roles>
+        <roles/>
+        <selectable>false</selectable>
+        <sys_class_name>sys_portal_page</sys_class_name>
+        <sys_created_by>haraguchi.munehisa</sys_created_by>
+        <sys_created_on>2024-07-16 04:24:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f93af6e393570210ff7fb1dcebba103d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>業務カレンダー(原口作成)：新しいタブ</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>sys_portal_page_f93af6e393570210ff7fb1dcebba103d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-03-10 09:09:48</sys_updated_on>
+        <title>業務カレンダー(原口作成)：新しいタブ</title>
+        <user/>
+        <view>業務カレンダー(原口作成)：新しいタブ</view>
+        <related_items_node>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba103d</page>
+                <summary>レベル別　一カ月の作業量(作業者)</summary>
+                <sys_created_by>haraguchi.munehisa</sys_created_by>
+                <sys_created_on>2024-07-16 04:41:20</sys_created_on>
+                <sys_id>222efa2b93570210ff7fb1dcebba10af</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                <sys_updated_on>2024-07-16 04:41:20</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2024-07-16 04:41:20">222efa2b93570210ff7fb1dcebba10af</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:41:20</sys_created_on>
+                        <sys_id>222efa2b93570210ff7fb1dcebba10b0</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:41:20</sys_updated_on>
+                        <value>bar</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2024-07-16 04:41:20">222efa2b93570210ff7fb1dcebba10af</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:41:20</sys_created_on>
+                        <sys_id>6e2efa2b93570210ff7fb1dcebba10af</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:41:20</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2024-07-16 04:41:20">222efa2b93570210ff7fb1dcebba10af</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:41:20</sys_created_on>
+                        <sys_id>a22efa2b93570210ff7fb1dcebba10af</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:41:20</sys_updated_on>
+                        <value>e3adbae793570210ff7fb1dcebba1071</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2024-07-16 04:41:20">222efa2b93570210ff7fb1dcebba10af</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:41:20</sys_created_on>
+                        <sys_id>aa2efa2b93570210ff7fb1dcebba10af</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:41:20</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2024-07-16 04:41:20">222efa2b93570210ff7fb1dcebba10af</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:41:20</sys_created_on>
+                        <sys_id>e22efa2b93570210ff7fb1dcebba10b0</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:41:20</sys_updated_on>
+                        <value>レベル別　一カ月の作業量(作業者)</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2024-07-16 04:41:20">222efa2b93570210ff7fb1dcebba10af</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:41:20</sys_created_on>
+                        <sys_id>e62efa2b93570210ff7fb1dcebba10af</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:41:20</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba103d</page>
+                <summary>正担当者別　今月の作業量合計</summary>
+                <sys_created_by>haraguchi.munehisa</sys_created_by>
+                <sys_created_on>2024-07-16 04:40:19</sys_created_on>
+                <sys_id>3bedbae793570210ff7fb1dcebba1080</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                <sys_updated_on>2024-07-16 04:40:19</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2024-07-16 04:40:19">3bedbae793570210ff7fb1dcebba1080</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:40:19</sys_created_on>
+                        <sys_id>33edbae793570210ff7fb1dcebba1082</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:40:19</sys_updated_on>
+                        <value>bar</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2024-07-16 04:40:19">3bedbae793570210ff7fb1dcebba1080</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:40:19</sys_created_on>
+                        <sys_id>7fedbae793570210ff7fb1dcebba1081</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:40:19</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2024-07-16 04:40:19">3bedbae793570210ff7fb1dcebba1080</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:40:19</sys_created_on>
+                        <sys_id>bbedbae793570210ff7fb1dcebba1081</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:40:19</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2024-07-16 04:40:19">3bedbae793570210ff7fb1dcebba1080</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:40:19</sys_created_on>
+                        <sys_id>bfedbae793570210ff7fb1dcebba1080</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:40:19</sys_updated_on>
+                        <value>caecfaa793570210ff7fb1dcebba10f6</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2024-07-16 04:40:19">3bedbae793570210ff7fb1dcebba1080</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:40:19</sys_created_on>
+                        <sys_id>f3edbae793570210ff7fb1dcebba1082</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:40:19</sys_updated_on>
+                        <value>正担当者別　今月の作業量合計</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2024-07-16 04:40:19">3bedbae793570210ff7fb1dcebba1080</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:40:19</sys_created_on>
+                        <sys_id>f7edbae793570210ff7fb1dcebba1081</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:40:19</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba103d</page>
+                <summary>正担当者別　週ごとの作業量</summary>
+                <sys_created_by>haraguchi.munehisa</sys_created_by>
+                <sys_created_on>2024-07-16 06:46:05</sys_created_on>
+                <sys_id>46ba9367931b0210ff7fb1dcebba103c</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                <sys_updated_on>2024-07-16 06:46:05</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2024-07-16 06:46:05">46ba9367931b0210ff7fb1dcebba103c</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:46:05</sys_created_on>
+                        <sys_id>02ba9367931b0210ff7fb1dcebba103e</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:46:05</sys_updated_on>
+                        <value>正担当者別　週ごとの作業量</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2024-07-16 06:46:05">46ba9367931b0210ff7fb1dcebba103c</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:46:05</sys_created_on>
+                        <sys_id>06ba9367931b0210ff7fb1dcebba103d</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:46:05</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2024-07-16 06:46:05">46ba9367931b0210ff7fb1dcebba103c</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:46:05</sys_created_on>
+                        <sys_id>4eba9367931b0210ff7fb1dcebba103d</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:46:05</sys_updated_on>
+                        <value>trend</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2024-07-16 06:46:05">46ba9367931b0210ff7fb1dcebba103c</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:46:05</sys_created_on>
+                        <sys_id>8aba9367931b0210ff7fb1dcebba103d</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:46:05</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2024-07-16 06:46:05">46ba9367931b0210ff7fb1dcebba103c</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:46:05</sys_created_on>
+                        <sys_id>c6ba9367931b0210ff7fb1dcebba103d</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:46:05</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2024-07-16 06:46:05">46ba9367931b0210ff7fb1dcebba103c</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:46:05</sys_created_on>
+                        <sys_id>caba9367931b0210ff7fb1dcebba103c</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:46:05</sys_updated_on>
+                        <value>2f79162793930210ff7fb1dcebba1031</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba103d</page>
+                <summary>リンク</summary>
+                <sys_created_by>haraguchi.munehisa</sys_created_by>
+                <sys_created_on>2024-07-22 00:56:52</sys_created_on>
+                <sys_id>5954856993a34210ff7fb1dcebba10aa</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                <sys_updated_on>2024-07-22 00:56:52</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2024-07-22 00:56:52">5954856993a34210ff7fb1dcebba10aa</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-22 00:56:52</sys_created_on>
+                        <sys_id>1154856993a34210ff7fb1dcebba10ab</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-22 00:56:52</sys_updated_on>
+                        <value>com.glide.cms.RenderBlock</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>type</name>
+                        <portal_section display_value="Created 2024-07-22 00:56:52">5954856993a34210ff7fb1dcebba10aa</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-22 00:56:52</sys_created_on>
+                        <sys_id>1954856993a34210ff7fb1dcebba10ab</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-22 00:56:52</sys_updated_on>
+                        <value>content_block_static</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2024-07-22 00:56:52">5954856993a34210ff7fb1dcebba10aa</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-22 00:56:52</sys_created_on>
+                        <sys_id>d154856993a34210ff7fb1dcebba10ab</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-22 00:56:52</sys_updated_on>
+                        <value>リンク</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2024-07-22 00:56:52">5954856993a34210ff7fb1dcebba10aa</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-22 00:56:52</sys_created_on>
+                        <sys_id>d954856993a34210ff7fb1dcebba10aa</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-22 00:56:52</sys_updated_on>
+                        <value>5e0403a393970210ff7fb1dcebba1044</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba103d</page>
+                <summary>二次チェック者別　今月の作業量合計</summary>
+                <sys_created_by>haraguchi.munehisa</sys_created_by>
+                <sys_created_on>2024-07-16 05:40:53</sys_created_on>
+                <sys_id>8bcb47ef93970210ff7fb1dcebba1010</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                <sys_updated_on>2024-07-16 05:40:53</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2024-07-16 05:40:53">8bcb47ef93970210ff7fb1dcebba1010</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:40:53</sys_created_on>
+                        <sys_id>07cb47ef93970210ff7fb1dcebba1011</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:40:53</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2024-07-16 05:40:53">8bcb47ef93970210ff7fb1dcebba1010</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:40:53</sys_created_on>
+                        <sys_id>0fcb47ef93970210ff7fb1dcebba1010</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:40:53</sys_updated_on>
+                        <value>2c7bcbaf93970210ff7fb1dcebba1022</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2024-07-16 05:40:53">8bcb47ef93970210ff7fb1dcebba1010</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:40:53</sys_created_on>
+                        <sys_id>43cb47ef93970210ff7fb1dcebba1011</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:40:53</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2024-07-16 05:40:53">8bcb47ef93970210ff7fb1dcebba1010</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:40:53</sys_created_on>
+                        <sys_id>4fcb47ef93970210ff7fb1dcebba1011</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:40:53</sys_updated_on>
+                        <value>二次チェック者別　今月の作業量合計</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2024-07-16 05:40:53">8bcb47ef93970210ff7fb1dcebba1010</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:40:53</sys_created_on>
+                        <sys_id>8bcb47ef93970210ff7fb1dcebba1011</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:40:53</sys_updated_on>
+                        <value>bar</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2024-07-16 05:40:53">8bcb47ef93970210ff7fb1dcebba1010</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:40:53</sys_created_on>
+                        <sys_id>c7cb47ef93970210ff7fb1dcebba1011</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:40:53</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba103d</page>
+                <summary>レベル別　一カ月の作業量(二次チェック者)</summary>
+                <sys_created_by>haraguchi.munehisa</sys_created_by>
+                <sys_created_on>2024-07-16 05:57:50</sys_created_on>
+                <sys_id>9fafc7e393d70210ff7fb1dcebba10c6</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                <sys_updated_on>2024-07-16 05:57:50</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2024-07-16 05:57:50">9fafc7e393d70210ff7fb1dcebba10c6</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:57:50</sys_created_on>
+                        <sys_id>13afc7e393d70210ff7fb1dcebba10c8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:57:50</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2024-07-16 05:57:50">9fafc7e393d70210ff7fb1dcebba10c6</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:57:50</sys_created_on>
+                        <sys_id>17afc7e393d70210ff7fb1dcebba10c7</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:57:50</sys_updated_on>
+                        <value>c92d4bef93970210ff7fb1dcebba1011</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2024-07-16 05:57:50">9fafc7e393d70210ff7fb1dcebba10c6</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:57:50</sys_created_on>
+                        <sys_id>5bafc7e393d70210ff7fb1dcebba10c8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:57:50</sys_updated_on>
+                        <value>レベル別　一カ月の作業量(二次チェック者)</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2024-07-16 05:57:50">9fafc7e393d70210ff7fb1dcebba10c6</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:57:50</sys_created_on>
+                        <sys_id>5fafc7e393d70210ff7fb1dcebba10c7</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:57:50</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2024-07-16 05:57:50">9fafc7e393d70210ff7fb1dcebba10c6</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:57:50</sys_created_on>
+                        <sys_id>97afc7e393d70210ff7fb1dcebba10c8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:57:50</sys_updated_on>
+                        <value>bar</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2024-07-16 05:57:50">9fafc7e393d70210ff7fb1dcebba10c6</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:57:50</sys_created_on>
+                        <sys_id>d3afc7e393d70210ff7fb1dcebba10c8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:57:50</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba103d</page>
+                <summary>二次チェック者　週ごとの作業量</summary>
+                <sys_created_by>haraguchi.munehisa</sys_created_by>
+                <sys_created_on>2024-07-16 06:48:52</sys_created_on>
+                <sys_id>b25b9f67931b0210ff7fb1dcebba1041</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                <sys_updated_on>2024-07-16 06:48:52</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2024-07-16 06:48:52">b25b9f67931b0210ff7fb1dcebba1041</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:48:52</sys_created_on>
+                        <sys_id>365b9f67931b0210ff7fb1dcebba1041</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:48:52</sys_updated_on>
+                        <value>8e5a17a3931b0210ff7fb1dcebba1005</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2024-07-16 06:48:52">b25b9f67931b0210ff7fb1dcebba1041</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:48:52</sys_created_on>
+                        <sys_id>3e5b9f67931b0210ff7fb1dcebba1041</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:48:52</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2024-07-16 06:48:52">b25b9f67931b0210ff7fb1dcebba1041</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:48:52</sys_created_on>
+                        <sys_id>765b9f67931b0210ff7fb1dcebba1042</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:48:52</sys_updated_on>
+                        <value>二次チェック者　週ごとの作業量</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2024-07-16 06:48:52">b25b9f67931b0210ff7fb1dcebba1041</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:48:52</sys_created_on>
+                        <sys_id>7a5b9f67931b0210ff7fb1dcebba1041</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:48:52</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2024-07-16 06:48:52">b25b9f67931b0210ff7fb1dcebba1041</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:48:52</sys_created_on>
+                        <sys_id>b25b9f67931b0210ff7fb1dcebba1042</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:48:52</sys_updated_on>
+                        <value>trend</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2024-07-16 06:48:52">b25b9f67931b0210ff7fb1dcebba1041</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 06:48:52</sys_created_on>
+                        <sys_id>fe5b9f67931b0210ff7fb1dcebba1041</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 06:48:52</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba103d</page>
+                <summary>リンク2</summary>
+                <sys_created_by>haraguchi.munehisa</sys_created_by>
+                <sys_created_on>2024-07-22 00:57:00</sys_created_on>
+                <sys_id>c354052993a34210ff7fb1dcebba10d8</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                <sys_updated_on>2024-07-22 00:57:00</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2024-07-22 00:57:00">c354052993a34210ff7fb1dcebba10d8</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-22 00:57:00</sys_created_on>
+                        <sys_id>4754052993a34210ff7fb1dcebba10d8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-22 00:57:00</sys_updated_on>
+                        <value>74bfa767939b0210ff7fb1dcebba10be</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2024-07-22 00:57:00">c354052993a34210ff7fb1dcebba10d8</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-22 00:57:00</sys_created_on>
+                        <sys_id>4f54052993a34210ff7fb1dcebba10d8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-22 00:57:00</sys_updated_on>
+                        <value>リンク2</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>type</name>
+                        <portal_section display_value="Created 2024-07-22 00:57:00">c354052993a34210ff7fb1dcebba10d8</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-22 00:57:00</sys_created_on>
+                        <sys_id>8354052993a34210ff7fb1dcebba10d9</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-22 00:57:00</sys_updated_on>
+                        <value>content_block_static</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2024-07-22 00:57:00">c354052993a34210ff7fb1dcebba10d8</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-22 00:57:00</sys_created_on>
+                        <sys_id>8b54052993a34210ff7fb1dcebba10d8</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-22 00:57:00</sys_updated_on>
+                        <value>com.glide.cms.RenderBlock</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba103d</page>
+                <summary>2次チェック者　レベル別一カ月の作業量</summary>
+                <sys_created_by>haraguchi.munehisa</sys_created_by>
+                <sys_created_on>2024-07-16 05:35:14</sys_created_on>
+                <sys_id>d48ac76f93970210ff7fb1dcebba1076</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                <sys_updated_on>2024-07-16 05:35:14</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2024-07-16 05:35:14">d48ac76f93970210ff7fb1dcebba1076</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:35:14</sys_created_on>
+                        <sys_id>1c8ac76f93970210ff7fb1dcebba1077</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:35:14</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2024-07-16 05:35:14">d48ac76f93970210ff7fb1dcebba1076</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:35:14</sys_created_on>
+                        <sys_id>588ac76f93970210ff7fb1dcebba1077</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:35:14</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2024-07-16 05:35:14">d48ac76f93970210ff7fb1dcebba1076</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:35:14</sys_created_on>
+                        <sys_id>5c8ac76f93970210ff7fb1dcebba1076</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:35:14</sys_updated_on>
+                        <value>d64a036f93970210ff7fb1dcebba10aa</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2024-07-16 05:35:14">d48ac76f93970210ff7fb1dcebba1076</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:35:14</sys_created_on>
+                        <sys_id>908ac76f93970210ff7fb1dcebba1078</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:35:14</sys_updated_on>
+                        <value>2次チェック者　レベル別一カ月の作業量</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2024-07-16 05:35:14">d48ac76f93970210ff7fb1dcebba1076</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:35:14</sys_created_on>
+                        <sys_id>948ac76f93970210ff7fb1dcebba1077</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:35:14</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2024-07-16 05:35:14">d48ac76f93970210ff7fb1dcebba1076</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 05:35:14</sys_created_on>
+                        <sys_id>dc8ac76f93970210ff7fb1dcebba1077</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 05:35:14</sys_updated_on>
+                        <value>heatmap</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+            <sys_portal action="INSERT_OR_UPDATE">
+                <dropzone/>
+                <offset/>
+                <page display_value="業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba103d</page>
+                <summary>正担当者　一カ月の作業量</summary>
+                <sys_created_by>haraguchi.munehisa</sys_created_by>
+                <sys_created_on>2024-07-16 04:24:36</sys_created_on>
+                <sys_id>ed5a36e393570210ff7fb1dcebba10de</sys_id>
+                <sys_mod_count>1</sys_mod_count>
+                <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                <sys_updated_on>2024-07-16 04:24:36</sys_updated_on>
+                <related_items_node>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>can_subscribe</name>
+                        <portal_section display_value="Created 2024-07-16 04:24:36">ed5a36e393570210ff7fb1dcebba10de</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:24:36</sys_created_on>
+                        <sys_id>255a36e393570210ff7fb1dcebba10e0</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:24:36</sys_updated_on>
+                        <value>true</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>help_text_window</name>
+                        <portal_section display_value="Created 2024-07-16 04:24:36">ed5a36e393570210ff7fb1dcebba10de</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:24:36</sys_created_on>
+                        <sys_id>615a36e393570210ff7fb1dcebba10e0</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:24:36</sys_updated_on>
+                        <value>report_widget_description</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>sys_id</name>
+                        <portal_section display_value="Created 2024-07-16 04:24:36">ed5a36e393570210ff7fb1dcebba10de</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:24:36</sys_created_on>
+                        <sys_id>655a36e393570210ff7fb1dcebba10df</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:24:36</sys_updated_on>
+                        <value>9a8f8ea793530210ff7fb1dcebba103f</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>title</name>
+                        <portal_section display_value="Created 2024-07-16 04:24:36">ed5a36e393570210ff7fb1dcebba10de</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:24:36</sys_created_on>
+                        <sys_id>a95a36e393570210ff7fb1dcebba10e0</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:24:36</sys_updated_on>
+                        <value>正担当者　一カ月の作業量</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>renderer</name>
+                        <portal_section display_value="Created 2024-07-16 04:24:36">ed5a36e393570210ff7fb1dcebba10de</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:24:36</sys_created_on>
+                        <sys_id>ad5a36e393570210ff7fb1dcebba10df</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:24:36</sys_updated_on>
+                        <value>com.glide.ui.portal.RenderReport</value>
+                    </sys_portal_preferences>
+                    <sys_portal_preferences action="INSERT_OR_UPDATE">
+                        <name>report_type</name>
+                        <portal_section display_value="Created 2024-07-16 04:24:36">ed5a36e393570210ff7fb1dcebba10de</portal_section>
+                        <sys_created_by>haraguchi.munehisa</sys_created_by>
+                        <sys_created_on>2024-07-16 04:24:36</sys_created_on>
+                        <sys_id>e55a36e393570210ff7fb1dcebba10e0</sys_id>
+                        <sys_mod_count>0</sys_mod_count>
+                        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+                        <sys_updated_on>2024-07-16 04:24:36</sys_updated_on>
+                        <value>heatmap</value>
+                    </sys_portal_preferences>
+                </related_items_node>
+            </sys_portal>
+        </related_items_node>
+    </sys_portal_page>
+</record_update>

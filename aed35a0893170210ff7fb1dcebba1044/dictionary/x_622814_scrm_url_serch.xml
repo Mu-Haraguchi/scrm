@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0ff66882939f4210ff7fb1dcebba105d" label="URL検索" max_length="40" name="x_622814_scrm_url_serch" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Calendar" max_length="32" name="u_calendar" reference="x_622814_scrm_calendar" type="reference"/>
+        <element label="Manual Check Seat URL" max_length="1024" name="u_manual_check_seat_url" type="url"/>
+        <element label="Storage location URL" max_length="1024" name="u_storage_location_url" type="url"/>
+        <index name="index">
+            <element name="u_calendar"/>
+        </index>
+    </element>
+</database>

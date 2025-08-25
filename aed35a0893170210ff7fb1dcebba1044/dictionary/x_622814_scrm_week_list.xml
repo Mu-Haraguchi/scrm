@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b76f4ae5936b4210ff7fb1dcebba10d1" label="Week list" max_length="40" name="x_622814_scrm_week_list" type="collection">
+        <element label="Date" max_length="40" name="u_date" type="glide_date"/>
+        <element label="Number" max_length="20" name="u_number" type="decimal"/>
+    </element>
+</database>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="content_block_static">
+    <content_block_static action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category>general</category>
+        <condition/>
+        <conditional>false</conditional>
+        <frame/>
+        <logged_on>false</logged_on>
+        <name>リンク</name>
+        <static_content><![CDATA[<h2><a href="x_622814_scrm_calendar_list" rel="nofollow">カレンダー</a></h2>
+<h2><a href="x_622814_scrm_calendar_list.do?sysparm_view&#61;_expired&amp;sysparm_query&#61;u_deadlineIN1,2,3,4,5^EQ" rel="nofollow">期限リスト</a></h2>
+<h2><a href="x_622814_scrm_check_seat_list" rel="nofollow">チェックシート</a></h2>
+<h2><a href="x_622814_scrm_new_simple_check_list" rel="nofollow">新規簡易</a></h2>
+<h2><a href="x_622814_scrm_url_serch_list" rel="nofollow">URL検索</a></h2>
+<p> </p>]]></static_content>
+        <sys_class_name>content_block_static</sys_class_name>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-16 05:10:12</sys_created_on>
+        <sys_id>5e0403a393970210ff7fb1dcebba1044</sys_id>
+        <sys_mod_count>29</sys_mod_count>
+        <sys_name>リンク</sys_name>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>content_block_static_5e0403a393970210ff7fb1dcebba1044</sys_update_name>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-22 01:14:50</sys_updated_on>
+    </content_block_static>
+    <sys_translated_text action="delete_multiple" query="documentkey=5e0403a393970210ff7fb1dcebba1044"/>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>5e0403a393970210ff7fb1dcebba1044</documentkey>
+        <fieldname>static_content</fieldname>
+        <language>ja</language>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-16 05:10:13</sys_created_on>
+        <sys_id>79c44fe393970210ff7fb1dcebba1005</sys_id>
+        <sys_mod_count>26</sys_mod_count>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-19 09:37:36</sys_updated_on>
+        <tablename>content_block_static</tablename>
+        <value>&lt;h2&gt;&lt;a href="x_622814_scrm_calendar_list" rel="nofollow"&gt;カレンダー&lt;/a&gt;&lt;/h2&gt;&#13;
+&lt;h2&gt;&lt;a href="x_622814_scrm_calendar_list.do?sysparm_view=_expired&amp;amp;sysparm_query=u_deadlineIN1,2,3,4,5^EQ" rel="nofollow"&gt;期限リスト&lt;/a&gt;&lt;/h2&gt;&#13;
+&lt;h2&gt;&lt;a href="x_622814_scrm_check_seat_list" rel="nofollow"&gt;チェックシート&lt;/a&gt;&lt;/h2&gt;&#13;
+&lt;h2&gt;&lt;a href="x_622814_scrm_new_simple_check_list" rel="nofollow"&gt;新規簡易&lt;/a&gt;&lt;/h2&gt;&#13;
+&lt;h2&gt;&lt;a href="x_622814_scrm_url_serch_list" rel="nofollow"&gt;URL検索&lt;/a&gt;&lt;/h2&gt;&#13;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;</value>
+    </sys_translated_text>
+</record_update>

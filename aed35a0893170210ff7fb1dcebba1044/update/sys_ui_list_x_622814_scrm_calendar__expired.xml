@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_622814_scrm_calendar" version="2" view="_expired">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_deadline</element>
+            <list_id display_value="x_622814_scrm_calendar" element="NULL" name="x_622814_scrm_calendar" parent="NULL" relationship="NULL" sys_domain="global" view="ce9ebd0193d70210ff7fb1dcebba105c">ff496a0193db0210ff7fb1dcebba104e</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 08:45:24</sys_created_on>
+            <sys_id>fb496a0193db0210ff7fb1dcebba104f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 08:45:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_622814_scrm_calendar" element="NULL" name="x_622814_scrm_calendar" parent="NULL" relationship="NULL" sys_domain="global" view="ce9ebd0193d70210ff7fb1dcebba105c">ff496a0193db0210ff7fb1dcebba104e</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 08:45:24</sys_created_on>
+            <sys_id>7f496a0193db0210ff7fb1dcebba104f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 08:45:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_case_master.u_case_id</element>
+            <list_id display_value="x_622814_scrm_calendar" element="NULL" name="x_622814_scrm_calendar" parent="NULL" relationship="NULL" sys_domain="global" view="ce9ebd0193d70210ff7fb1dcebba105c">ff496a0193db0210ff7fb1dcebba104e</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 08:45:24</sys_created_on>
+            <sys_id>ff496a0193db0210ff7fb1dcebba104f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 08:45:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_pic</element>
+            <list_id display_value="x_622814_scrm_calendar" element="NULL" name="x_622814_scrm_calendar" parent="NULL" relationship="NULL" sys_domain="global" view="ce9ebd0193d70210ff7fb1dcebba105c">ff496a0193db0210ff7fb1dcebba104e</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 08:45:24</sys_created_on>
+            <sys_id>73496a0193db0210ff7fb1dcebba1050</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 08:45:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_case_master.u_work_details</element>
+            <list_id display_value="x_622814_scrm_calendar" element="NULL" name="x_622814_scrm_calendar" parent="NULL" relationship="NULL" sys_domain="global" view="ce9ebd0193d70210ff7fb1dcebba105c">ff496a0193db0210ff7fb1dcebba104e</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 08:45:24</sys_created_on>
+            <sys_id>f3496a0193db0210ff7fb1dcebba1050</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 08:45:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_sd_report_date</element>
+            <list_id display_value="x_622814_scrm_calendar" element="NULL" name="x_622814_scrm_calendar" parent="NULL" relationship="NULL" sys_domain="global" view="ce9ebd0193d70210ff7fb1dcebba105c">ff496a0193db0210ff7fb1dcebba104e</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 08:45:24</sys_created_on>
+            <sys_id>77496a0193db0210ff7fb1dcebba1050</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 08:45:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_622814_scrm_calendar</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 08:45:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ff496a0193db0210ff7fb1dcebba104e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_622814_scrm_calendar</sys_name>
+            <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+            <sys_update_name>sys_ui_list_x_622814_scrm_calendar__expired</sys_update_name>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 08:45:24</sys_updated_on>
+            <sys_user/>
+            <view display_value=" Expired" name="_expired">ce9ebd0193d70210ff7fb1dcebba105c</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

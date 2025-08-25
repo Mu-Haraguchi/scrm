@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name>Deadline list</action_name>
+        <active>true</active>
+        <client>true</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>!(RP.isRelatedList())</condition>
+        <form_action>false</form_action>
+        <form_button>false</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>true</isolate_script>
+        <list_action>true</list_action>
+        <list_banner_button>true</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>期限リスト</name>
+        <onclick>Deadline()</onclick>
+        <order>60</order>
+        <script><![CDATA[function Deadline (){
+	var ga = new GlideAjax('x_622814_scrm.SCRM_Client');
+	ga.addParam('sysparm_name', 'Get_instance_name');
+	ga.getXML(Get_Parse);
+
+	function Get_Parse(response) {
+		var answer = response.responseXML.documentElement.getAttribute("answer");
+		g_navigation.open(answer+'now/nav/ui/classic/params/target/x_622814_scrm_calendar_list.do%3Fsysparm_userpref_module%3Df86df5cd93970210ff7fb1dcebba108d%26sysparm_view%3D_expired%26sysparm_query%3Du_deadlineIN1%252C2%252C3%252C4%252C5%255EEQ');
+	}
+}]]></script>
+        <show_insert>true</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>haraguchi.munehisa</sys_created_by>
+        <sys_created_on>2024-07-11 06:23:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e124694a93d38210ff7fb1dcebba1038</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>期限リスト</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>sys_ui_action_e124694a93d38210ff7fb1dcebba1038</sys_update_name>
+        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+        <sys_updated_on>2024-07-11 06:32:05</sys_updated_on>
+        <table>x_622814_scrm_url_serch</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>

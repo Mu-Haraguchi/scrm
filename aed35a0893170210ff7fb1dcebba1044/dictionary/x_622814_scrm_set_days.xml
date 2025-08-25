@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="36b1d52593e34210ff7fb1dcebba10b4" label="月最終日 ／最終日／対象年月／ご利管確定日" max_length="40" name="x_622814_scrm_set_days" type="collection">
+        <element label="月最終営業日" max_length="40" name="u_last_bus_day_of_month" type="glide_date"/>
+        <element label="最終日" max_length="40" name="u_last_day" type="glide_date"/>
+        <element display="true" label="対象年月(月初日)" max_length="40" name="u_target_date" type="glide_date"/>
+        <element label="ご利管確定日" max_length="40" name="u_usage_manage_day" type="glide_date"/>
+    </element>
+</database>

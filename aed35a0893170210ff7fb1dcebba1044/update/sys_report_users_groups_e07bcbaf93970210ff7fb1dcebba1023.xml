@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups">
+    <sys_report_users_groups action="INSERT_OR_UPDATE">
+        <group_id/>
+        <report_id display_value="二次チェック者別　一カ月の作業量合計">2c7bcbaf93970210ff7fb1dcebba1022</report_id>
+        <sys_class_name>sys_report_users_groups</sys_class_name>
+        <sys_created_by>haraguchi.munehisa</sys_created_by>
+        <sys_created_on>2024-07-16 05:39:21</sys_created_on>
+        <sys_id>e07bcbaf93970210ff7fb1dcebba1023</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2c7bcbaf93970210ff7fb1dcebba1022</sys_name>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>sys_report_users_groups_e07bcbaf93970210ff7fb1dcebba1023</sys_update_name>
+        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+        <sys_updated_on>2024-07-16 05:39:21</sys_updated_on>
+        <user_id display_value="Munehisa Haraguchi">ccbb47e393d40210ff7fb1dcebba1038</user_id>
+    </sys_report_users_groups>
+</record_update>

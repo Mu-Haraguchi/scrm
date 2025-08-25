@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="u_deadline" table="x_622814_scrm_calendar" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>u_deadline</element>
+            <name>x_622814_scrm_calendar</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:22:35</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>u_deadline</sys_name>
+            <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+            <sys_update_name>sys_choice_x_622814_scrm_calendar_u_deadline</sys_update_name>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:22:35</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_deadline</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Expired</label>
+            <language>en</language>
+            <name>x_622814_scrm_calendar</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:25:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:25:39</sys_updated_on>
+            <value>1</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_deadline</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>期限切れ</label>
+            <language>ja</language>
+            <name>x_622814_scrm_calendar</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:22:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:22:35</sys_updated_on>
+            <value>1</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_deadline</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Until today</label>
+            <language>en</language>
+            <name>x_622814_scrm_calendar</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:26:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:26:15</sys_updated_on>
+            <value>2</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_deadline</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>今日まで</label>
+            <language>ja</language>
+            <name>x_622814_scrm_calendar</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:23:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:23:01</sys_updated_on>
+            <value>2</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_deadline</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>1 business day left</label>
+            <language>en</language>
+            <name>x_622814_scrm_calendar</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:26:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:26:58</sys_updated_on>
+            <value>3</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_deadline</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>あと１営業日</label>
+            <language>ja</language>
+            <name>x_622814_scrm_calendar</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:23:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:23:28</sys_updated_on>
+            <value>3</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_deadline</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>2 business day left</label>
+            <language>en</language>
+            <name>x_622814_scrm_calendar</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:27:25</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:27:25</sys_updated_on>
+            <value>4</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_deadline</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>あと２営業日</label>
+            <language>ja</language>
+            <name>x_622814_scrm_calendar</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:23:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:23:59</sys_updated_on>
+            <value>4</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_deadline</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>3 business day left</label>
+            <language>en</language>
+            <name>x_622814_scrm_calendar</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:27:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:27:49</sys_updated_on>
+            <value>5</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>u_deadline</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>あと３営業日</label>
+            <language>ja</language>
+            <name>x_622814_scrm_calendar</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-08 05:24:31</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-08 05:24:31</sys_updated_on>
+            <value>5</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

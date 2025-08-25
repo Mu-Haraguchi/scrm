@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_main_reception_status_items" label="H列の受付状況の依頼メニュー大項目（見出し）と相違ないか 比較対象：雛形フォーマット" language="ja" table="x_622814_scrm_new_simple_check">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_main_reception_status_items</element>
+            <help/>
+            <hint/>
+            <label>H列の受付状況の依頼メニュー大項目（見出し）と相違ないか 比較対象：雛形フォーマット</label>
+            <language>ja</language>
+            <name>x_622814_scrm_new_simple_check</name>
+            <plural>H列の受付状況の依頼メニュー大項目（見出し）と相違ないか 比較対象：雛形フォーマット</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-12 02:40:59</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>H列の受付状況の依頼メニュー大項目（見出し）と相違ないか 比較対象：雛形フォーマット</sys_name>
+            <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+            <sys_update_name>sys_documentation_x_622814_scrm_new_simple_check_u_main_reception_status_items_ja</sys_update_name>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-12 02:40:59</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

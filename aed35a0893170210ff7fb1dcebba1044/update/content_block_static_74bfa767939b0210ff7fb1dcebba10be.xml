@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="content_block_static">
+    <content_block_static action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category>general</category>
+        <condition/>
+        <conditional>false</conditional>
+        <frame/>
+        <logged_on>false</logged_on>
+        <name>リンク2</name>
+        <static_content><![CDATA[<p> </p>
+<p><a href="x_622814_scrm_case_master_list" rel="nofollow">案件マスタ・登録照会</a></p>
+<p>レベル判定・登録</p>
+<p>祝・休日テーブル</p>
+<p>SD報告日用リスト</p>
+<p>お客様報告日用リスト</p>
+<p>第○週リスト</p>
+<p>担当者リスト</p>
+<p>シンプル案件リスト</p>
+<p>ステータスリスト</p>
+<p>記号リスト</p>
+<p>月最終営業日/最終日/対象年月/ご利管確定日</p>]]></static_content>
+        <sys_class_name>content_block_static</sys_class_name>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-16 08:22:53</sys_created_on>
+        <sys_id>74bfa767939b0210ff7fb1dcebba10be</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>リンク2</sys_name>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>content_block_static_74bfa767939b0210ff7fb1dcebba10be</sys_update_name>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-22 01:21:54</sys_updated_on>
+    </content_block_static>
+    <sys_translated_text action="delete_multiple" query="documentkey=74bfa767939b0210ff7fb1dcebba10be"/>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>74bfa767939b0210ff7fb1dcebba10be</documentkey>
+        <fieldname>static_content</fieldname>
+        <language>ja</language>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-16 08:22:53</sys_created_on>
+        <sys_id>4ce07b67939b0210ff7fb1dcebba101f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-19 09:28:13</sys_updated_on>
+        <tablename>content_block_static</tablename>
+        <value>&lt;p&gt;&amp;nbsp;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;案件マスタ・登録照会&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;レベル判定・登録&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;祝・休日テーブル&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;SD報告日用リスト&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;お客様報告日用リスト&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;第○週リスト&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;担当者リスト&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;シンプル案件リスト&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;ステータスリスト&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;記号リスト&lt;/a&gt;&lt;/p&gt;&#13;
+&lt;p&gt;&lt;a&gt;月最終営業日/最終日/対象年月/ご利管確定日&lt;/a&gt;&lt;/p&gt;</value>
+    </sys_translated_text>
+</record_update>

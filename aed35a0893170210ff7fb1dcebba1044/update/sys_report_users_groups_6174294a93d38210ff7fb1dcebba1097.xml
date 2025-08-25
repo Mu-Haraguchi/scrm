@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups">
+    <sys_report_users_groups action="INSERT_OR_UPDATE">
+        <group_id/>
+        <report_id display_value="カウント集計(二次チェック者)">e974294a93d38210ff7fb1dcebba1096</report_id>
+        <sys_class_name>sys_report_users_groups</sys_class_name>
+        <sys_created_by>osanai.syoei</sys_created_by>
+        <sys_created_on>2024-07-11 06:18:32</sys_created_on>
+        <sys_id>6174294a93d38210ff7fb1dcebba1097</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>e974294a93d38210ff7fb1dcebba1096</sys_name>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>sys_report_users_groups_6174294a93d38210ff7fb1dcebba1097</sys_update_name>
+        <sys_updated_by>osanai.syoei</sys_updated_by>
+        <sys_updated_on>2024-07-11 06:18:32</sys_updated_on>
+        <user_id display_value="Syoei Osanai">2b745be3935c0210ff7fb1dcebba109d</user_id>
+    </sys_report_users_groups>
+</record_update>

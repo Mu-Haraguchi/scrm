@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="954ca14593570210ff7fb1dcebba1053" label="SCRM PIC" max_length="40" name="x_622814_scrm_scrm_pic" type="collection">
+        <element function_definition="glidefunction:length(u_user_name)" function_field="true" label="TEST" max_length="15" name="rpt_test" read_only="true" type="decimal"/>
+        <element label="2次チェック者" max_length="40" name="u_2nd_checker" type="boolean"/>
+        <element label="作業担当者" max_length="40" name="u_pic" type="boolean"/>
+        <element label="ユーザID" max_length="40" name="u_user_id" type="string"/>
+        <element display="true" label="ユーザ名" max_length="40" name="u_user_name" type="string"/>
+    </element>
+</database>

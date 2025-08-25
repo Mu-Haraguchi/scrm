@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_manual_check_seat_url" label="Manual Check Seat URL" language="en" table="x_622814_scrm_url_serch">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_manual_check_seat_url</element>
+            <help/>
+            <hint/>
+            <label>Manual Check Seat URL</label>
+            <language>en</language>
+            <name>x_622814_scrm_url_serch</name>
+            <plural>Manual Check Seat URLs</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>haraguchi.munehisa</sys_created_by>
+            <sys_created_on>2024-07-11 02:11:57</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Manual Check Seat URL</sys_name>
+            <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+            <sys_update_name>sys_documentation_x_622814_scrm_url_serch_u_manual_check_seat_url_en</sys_update_name>
+            <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+            <sys_updated_on>2024-07-11 02:11:57</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

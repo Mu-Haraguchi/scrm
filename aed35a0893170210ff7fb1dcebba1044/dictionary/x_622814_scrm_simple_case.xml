@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1c468669932b4210ff7fb1dcebba107e" label="Simple case" max_length="40" name="x_622814_scrm_simple_case" type="collection">
+        <element label="Simple case" max_length="40" name="u_simple_case" type="string"/>
+    </element>
+</database>

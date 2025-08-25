@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="pa_m2m_dashboard_tabs">
+    <pa_m2m_dashboard_tabs action="INSERT_OR_UPDATE">
+        <dashboard display_value="業務カレンダー(原口作成)">a7f93a6b93d30210ff7fb1dcebba1004</dashboard>
+        <home>false</home>
+        <homepage/>
+        <order>1</order>
+        <sys_class_name>pa_m2m_dashboard_tabs</sys_class_name>
+        <sys_created_by>haraguchi.munehisa</sys_created_by>
+        <sys_created_on>2024-07-16 04:24:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bd3af6e393570210ff7fb1dcebba1049</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>a7f93a6b93d30210ff7fb1dcebba1004</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SCRM" source="x_622814_scrm">aed35a0893170210ff7fb1dcebba1044</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SCRM">aed35a0893170210ff7fb1dcebba1044</sys_scope>
+        <sys_update_name>pa_m2m_dashboard_tabs_bd3af6e393570210ff7fb1dcebba1049</sys_update_name>
+        <sys_updated_by>haraguchi.munehisa</sys_updated_by>
+        <sys_updated_on>2024-07-16 04:24:04</sys_updated_on>
+        <tab display_value="f93af6e393570210ff7fb1dcebba1041&#7;業務カレンダー(原口作成)：新しいタブ">f93af6e393570210ff7fb1dcebba1041</tab>
+    </pa_m2m_dashboard_tabs>
+</record_update>

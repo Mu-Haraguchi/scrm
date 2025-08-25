@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="32b2b556939bc210ff7fb1dcebba103b" label="新規簡易" max_length="40" name="x_622814_scrm_new_simple_check" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Report date" max_length="40" name="report_date" type="boolean"/>
+        <element label="Calendar" max_length="32" name="u_calendar" reference="x_622814_scrm_calendar" type="reference"/>
+        <element label="Campany name" max_length="40" name="u_campany_name" type="boolean"/>
+        <element label="Case ID" max_length="40" name="u_case_id" type="boolean"/>
+        <element label="Count" max_length="40" name="u_count" type="boolean"/>
+        <element label="Detailed menu2" max_length="40" name="u_detailed_menu2" type="boolean"/>
+        <element label="docomo signature" max_length="40" name="u_docomo_signature" type="boolean"/>
+        <element label="File name" max_length="40" name="u_file_name" type="boolean"/>
+        <element label="Main reception status items" max_length="40" name="u_main_reception_status_items" type="boolean"/>
+        <element label="Manual details" max_length="40" name="u_manual_details" type="boolean"/>
+        <element label="Manual password" max_length="40" name="u_manual_password" type="boolean"/>
+        <element label="Manual password for report" max_length="40" name="u_manual_password_for_report" type="boolean"/>
+        <element label="Meeting Management Number" max_length="40" name="u_meeting_mng_number" type="boolean"/>
+        <element label="Meeting Name" max_length="40" name="u_meeting_name" type="boolean"/>
+        <element label="Monthly report" max_length="40" name="u_monthly_report" type="boolean"/>
+        <element label="Others" max_length="40" name="u_others" type="boolean"/>
+        <element label="Reception status display order" max_length="40" name="u_reception_status_display_order" type="boolean"/>
+        <element label="Remarks" max_length="2000" name="u_remarks" type="string"/>
+        <element label="Requested date" max_length="40" name="u_requested_date" type="glide_date"/>
+        <element label="Request menu" max_length="40" name="u_request_menu" type="boolean"/>
+        <element label="Request menu display order" max_length="40" name="u_request_menu_display_order" type="boolean"/>
+        <element label="SharePoint storage" max_length="40" name="u_sharepoint_storage" type="boolean"/>
+        <element label="Sub reception status items" max_length="40" name="u_sub_reception_status_items" type="boolean"/>
+        <element label="Updated date" max_length="40" name="u_updated_date" type="glide_date"/>
+        <element choice="3" default="0" label="月例確認記入／チェック者" max_length="40" name="u_who_check" type="string">
+            <choice>
+                <element inactive_on_update="false" label="月例確認記入" language="ja" sequence="0" value="0"/>
+                <element inactive_on_update="false" label="チェック者" language="ja" sequence="1" value="1"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="u_calendar"/>
+        </index>
+    </element>
+</database>
